@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyCast | Weather App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="cloud cloud1"></div>
+    <div class="cloud cloud2"></div>
+    <div class="cloud cloud3"></div>
+    <!-- Navbar -->
+    <nav>
+        <h1>SkyCast</h1>
+        <div class="search-box">
+            <p id="current_Time"></p>
+            <input type="text" id="cityInput" placeholder="Search city...">
+            <button class="searchBtn">Search</button>
+            
+        </div>
+    </nav>
+
+    <!-- Main Weather Section -->
+    <section class="weather-main">
+        <h2 id="cityName">--</h2>
+        <div class="box">
+            <p id="temp">--°C</p>
+            <img id="icon" src="" alt="">
+        </div>        
+        <p id="feelsLike">(Feels like --°C)</p>
+        <span id="dayNight">--</span>        
+        <span id="conditionText"></span>
+        <p id="lastUpdated"></p>
+        
+    </section>
+
+    <!-- Cards -->
+    <section class="cards">
+        <div class="card">
+            <h3>Pressure</h3>
+            <p id="pressure">--</p>
+        </div>
+        <div class="card">
+            <h3>Humidity</h3>
+            <p id="humidity">--</p>
+        </div>
+        <div class="card">
+            <h3>Precipitation</h3>
+            <p id="precip">--</p>
+        </div>
+        <div class="card">
+            <h3>Wind</h3>
+            <p id="wind">--</p>
+        </div>
+        <div class="card">
+            <h3>Visibility</h3>
+            <p id="visibility">--</p>
+        </div>
+        <div class="card">
+            <h3>UV Index</h3>
+            <p id="uv">--</p>
+        </div>
+        <div class="card">
+            <h3>Dew Point</h3>
+            <p id="dew">--</p>
+        </div>
+    </section>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
